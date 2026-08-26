@@ -1,16 +1,30 @@
-## Hi there 👋
+### Abhishek Simgekar
 
-<!--
-**abhishekSF/abhishekSF** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Enterprise software engineer with 10 years of experience across Salesforce implementations (analytics, marketing, development, architecture).
 
-Here are some ideas to get you started:
+Currently building practical tools and moving toward **Forward Deployed Engineering**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Featured projects
+
+**[MacMedic](https://github.com/abhishekSF/MacMedic)**  
+Native menu-bar tool for older Intel Macs. Live system metrics, process control, and cleanup utilities that stay light.
+
+**[kernel](https://github.com/abhishekSF/kernel)**  
+Local-first focus timer with an hourglass interface. All data stays on the device. Optional privacy-focused browser extension for project time tracking.
+
+**[PurePetrolHyd](https://github.com/abhishekSF/PurePetrolHyd)**  
+Map of ethanol-free and 100-octane petrol pumps in Hyderabad. Searchable and built for everyday use.
+
+---
+
+### Current focus
+
+Practical local tools · AI systems · open-source work that solves real problems
+
+---
+
+### Connect
+
+[X](https://x.com/ASMGKR)
